@@ -92,6 +92,15 @@ def height_of_tree(root):
 
 	return height
 
+def height(root):
+
+	if root is None:
+		return 0 
+	left_height = height(root.left)
+	right_height = height(root.right)
+
+	return 1 + max(left_height,right_height)
+
 
 
 
@@ -111,3 +120,4 @@ root = create_tree()
 print("Preorder Traversal:")
 preorder(root)
 print("\nHeight of Tree:", height_of_tree(root))
+print("\nRecursive height of tree is: ", height(root))

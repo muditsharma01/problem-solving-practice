@@ -51,6 +51,30 @@ def deletion(root,val):
 			while node_return.left is not None:
 				node_return = node_return.left
 
+def diameter_tree(root):
+
+    diameter = 0
+
+    def height(root):
+        nonlocal diameter
+
+        if root is None:
+            return 0
+
+        left_height = height(root.left)
+        right_height = height(root.right)
+
+        diameter = max(diameter, left_height + right_height)
+
+        return 1 + max(left_height, right_height)
+
+    height(root)
+
+    return diameter
+
+def max_path_sum(root):
+	
+
 
 
 root = None
