@@ -29,7 +29,7 @@ class Graph:
         print(vertex, end=" ")
 
          
-        Loop starting
+        
         for neighbor in self.adjlist[vertex]:
             if neighbor not in visited:
                 self.dfs(neighbor, visited)
