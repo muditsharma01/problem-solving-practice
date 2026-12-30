@@ -1,5 +1,3 @@
-
-
 def climbing_stairs_tabulation(n):
 
     dp = [0] * (n+1)

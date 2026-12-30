@@ -1,5 +1,3 @@
-
-
 def climbing_stairs(n):
 
     if n == 1:
@@ -17,14 +15,6 @@ def climbing_stairs(n):
         prev1 = current 
 
     return prev1
-
-
-
-
-
-
-
-
 
 
 n = int(input("Enter number of stairs: "))
